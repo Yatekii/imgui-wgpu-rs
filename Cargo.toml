@@ -23,7 +23,7 @@ exclude = [".gitignore", ".github", "resources"]
 bytemuck = "1"
 imgui = "0.12"
 log = "0.4"
-smallvec = "1"
+smallvec = "2"
 wgpu = "30"
 
 [dev-dependencies]
